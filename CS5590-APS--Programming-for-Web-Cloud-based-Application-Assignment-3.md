@@ -33,6 +33,10 @@ and this is the image
 Mapquest API for Layers (did the same for traffic, incidents, and market layer, same code and variables were used): https://developer.mapquest.com/documentation/mapquest-js/v1.1/l-mapquest-incidents-layer/
 Mapquest Traffic API: https://developer.mapquest.com/documentation/traffic-api/
 
+i did virtualization using D3.Js where i plot location for my friends and followers on twitters this is the output. 
+![](https://github.com/Abimbola123/CS5590-APS--Programming-for-Web-Cloud-based-Application/commit/bdaf37a6896628c731138bcd674d3fa02dc8344b)
+
+
 
 
 my codes are located in https://github.com/Abimbola123/lab-
