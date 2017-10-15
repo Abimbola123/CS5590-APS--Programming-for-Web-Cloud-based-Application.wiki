@@ -3,10 +3,7 @@ Welcome to the lab- wiki!
  In this lab i created an application which display the location of the weather  i got an Api  from both google and Facebook the references are below are the img for the google map
 this are my img
 showing my location
-![](https://github.com/Abimbola123/CS5590-APS--Programming-for-Web-Cloud-based-Application/blob/master/Lab%203%20Documentaion/geolocation%202.PNG)
-showing my present location
-![](https://github.com/Abimbola123/CS5590-APS--Programming-for-Web-Cloud-based-Application/blob/master/Lab%203%20Documentaion/geolocation.PNG)
-weather
+
 ![](https://github.com/Abimbola123/CS5590-APS--Programming-for-Web-Cloud-based-Application/blob/master/Lab%203%20Documentaion/google%20weather.PNG)
 for the facebook i got the facebook Api
 and this is the image
