@@ -11,6 +11,7 @@ square root of 25
 ![](https://github.com/Abimbola123/CS5590-APS--Programming-for-Web-Cloud-based-Application/blob/master/ICP4/DOCUMENTATION/calulator%204.JPG)
 click on =
 ![](https://github.com/Abimbola123/CS5590-APS--Programming-for-Web-Cloud-based-Application/blob/master/ICP4/DOCUMENTATION/calutor%206.JPG)
+my code is located in https://github.com/Abimbola123/CS5590-APS--Programming-for-Web-Cloud-based-Application/tree/master/ICP4
 References
 https://www.w3schools.com/angular/default.asp•
 https://docs.angularjs.org/guide•
