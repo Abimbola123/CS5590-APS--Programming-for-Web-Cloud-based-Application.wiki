@@ -1,6 +1,6 @@
 Objective:
-Create an application which displays nearby restaurants using Four Square API)
-Aim:To get different addresses of receipt for each location
+Create an application which displays nearby restaurants using Four Square API).
+Aim:To get different addresses of receipt for each location.
 Languages use: Html, css, java script,Angular js, Ajax,
 Method: i created an account with foursquare .com so as to get the API for developing the app.
 Api foursquare was created. here is my client id and client secret
